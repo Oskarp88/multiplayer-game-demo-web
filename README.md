@@ -1,16 +1,30 @@
-# multiplayer_demo
+# Multiplayer Game Demo Web
 
-A new Flutter project.
+Demo web client for the **Multiplayer Game Backend (Node.js + Socket.IO)**.
 
-## Getting Started
+This project showcases:
 
-This project is a starting point for a Flutter application.
+- Real-time matchmaking
+- 2-player and 4-player game modes
+- Live gameplay synchronization
+- Authentication flow
+- Web demo connected to the production backend
 
-A few resources to get you started if this is your first Flutter project:
+## Live Demo
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Coming soon
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Backend
+
+This repository contains **only the demo web client**.  
+The backend source code is **not included**.
+
+## Tech Stack
+
+- Flutter Web
+- Socket.IO client
+- REST API integration
+
+## Notes
+
+This demo is used to showcase the backend functionality for presentation and testing purposes.
